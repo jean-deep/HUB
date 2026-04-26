@@ -127,9 +127,9 @@
 
             // 2. Scan VPS (if provided)
             if (vpsIp) {
-                scanPromises.push(checkService(`http://${vpsIp}`, 'VPS', 'server'));
+                scanPromises.push(checkService(`https://${vpsIp}`, 'VPS', 'server'));
                 COMMON_PORTS.forEach(port => {
-                    scanPromises.push(checkService(`http://${vpsIp}:${port}`, 'VPS', 'server'));
+                    scanPromises.push(checkService(`https://${vpsIp}:${port}`, 'VPS', 'server'));
                 });
             }
 
